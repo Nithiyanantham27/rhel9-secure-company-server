@@ -3,7 +3,7 @@
 ## Objective
 Secure Linux server with role-based access, LVM storage, SELinux-protected web hosting,  firewall, hardened SSH, auditing and automated backups.
 
-##Skills
+## Skills
 -Package Managwement: dnf,rpm
 -Users and Groups: staff,managers,password aging
 -Storage: LVM +XFS,online extend
@@ -13,19 +13,19 @@ Secure Linux server with role-based access, LVM storage, SELinux-protected web h
 -Processes: nice, renice, kill , service recovery
 -Administration: cron backups, health check
 
-##SELinux incident
+## SELinux incident
 Apache could not read /webdata (label default_t, AVC denial logged). Fixed with semanage fcontext and restorecon. SELinux stayed Enforcing.
 
-##Structure
+## Structure
 scripts/, configs/, docs/ (command outputs), screenshots/
 
-##Author
+## Author
 Nithiyanantham
 
-##Screenshots
+## Screenshots
 ![System](screenshots/01-system.png)
 ![Users](screenshots/02-users-groups.png)
-![Storage](screenshot/03-storage.png)
-![Permission](screenshots/04-permission.png)
+![Storage](screenshots/03-storage.png)
+![Permission](screenshots/04-permissions.png)
 ![SELinux](screenshots/05-selinux.png)
 ![Security](screenshots/06-security-health.png)
