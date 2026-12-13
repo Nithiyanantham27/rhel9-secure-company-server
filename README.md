@@ -23,9 +23,9 @@ scripts/, configs/, docs/ (command outputs), screenshots/
 Nithiyanantham
 
 ## Screenshots
-![System](screenshots/01-system.png)
-![Users](screenshots/02-users-groups.png)
-![Storage](screenshots/03-storage.png)
-![Permission](screenshots/04-permission.png)
-![SELinux](screenshots/05-selinux.png)
-![Security](screenshots/06-security-health.png)
+![System](screenshots/01-system.png.png)
+![Users](screenshots/02-users-groups.png.png)
+![Storage](screenshots/03-storage.png.png)
+![Permission](screenshots/04-permission.png.png)
+![SELinux](screenshots/05-selinux.png.png)
+![Security](screenshots/06-security-health.png.png)
