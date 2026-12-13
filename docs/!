@@ -1,4 +1,0 @@
-DocumentRoot "/webdata"
-<Directory "/webdata">
-	Require all granted
-</Directory>
