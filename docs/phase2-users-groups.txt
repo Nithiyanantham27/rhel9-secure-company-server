@@ -1,0 +1,12 @@
+uid=1001(alice) gid=1003(alice) groups=1003(alice),1001(staff)
+uid=1002(bob) gid=1004(bob) groups=1004(bob),1001(staff)
+uid=1003(carol) gid=1005(carol) groups=1005(carol),1002(managers)
+staff:x:1001:alice,bob
+managers:x:1002:carol
+Last password change					: Dec 13, 2026
+Password expires					: Feb 11, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 60
+Number of days of warning before password expires	: 7

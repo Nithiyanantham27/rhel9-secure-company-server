@@ -1,0 +1,97 @@
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: enp0s3
+  sources: 
+  services: cockpit dhcpv6-client http ssh
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+PermitRootLogin no
+MaxAuthTries 3
+LoginGraceTime 30
+X11Forwarding no
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+----
+time->Sun Dec 13 10:55:40 2026
+type=PROCTITLE msg=audit(1797139540.495:928): proctitle=617564697463746C002D77002F6574632F706173737764002D70007761002D6B006964656E74697479
+type=SYSCALL msg=audit(1797139540.495:928): arch=c000003e syscall=44 success=yes exit=1076 a0=4 a1=7ffd2fcc20d0 a2=434 a3=0 items=0 ppid=3683 pid=3684 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=(null)
+type=CONFIG_CHANGE msg=audit(1797139540.495:928): auid=1000 ses=1 subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 op=add_rule key="identity" list=4 res=1
+----
+time->Sun Dec 13 10:55:56 2026
+type=PROCTITLE msg=audit(1797139556.120:935): proctitle=617564697463746C002D77002F6574632F736861646F77002D70007761002D6B006964656E74697479
+type=PATH msg=audit(1797139556.120:935): item=0 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139556.120:935): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SOCKADDR msg=audit(1797139556.120:935): saddr=100000000000000000000000
+type=SYSCALL msg=audit(1797139556.120:935): arch=c000003e syscall=44 success=yes exit=1076 a0=4 a1=7ffec27ad540 a2=434 a3=0 items=1 ppid=3688 pid=3689 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key=(null)
+type=CONFIG_CHANGE msg=audit(1797139556.120:935): auid=1000 ses=1 subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 op=add_rule key="identity" list=4 res=1
+----
+time->Sun Dec 13 10:57:04 2026
+type=PROCTITLE msg=audit(1797139624.618:948): proctitle=757365726164640074656D7075736572
+type=PATH msg=audit(1797139624.618:948): item=0 name="/etc/passwd" inode=33690843 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139624.618:948): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139624.618:948): arch=c000003e syscall=257 success=yes exit=5 a0=ffffff9c a1=5581835c3fc0 a2=20902 a3=0 items=1 ppid=3698 pid=3699 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:04 2026
+type=PROCTITLE msg=audit(1797139624.635:949): proctitle=757365726164640074656D7075736572
+type=PATH msg=audit(1797139624.635:949): item=0 name="/etc/shadow" inode=33690829 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139624.635:949): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139624.635:949): arch=c000003e syscall=257 success=yes exit=10 a0=ffffff9c a1=5581835c3b60 a2=20902 a3=0 items=1 ppid=3698 pid=3699 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:04 2026
+type=PROCTITLE msg=audit(1797139624.652:952): proctitle=757365726164640074656D7075736572
+type=PATH msg=audit(1797139624.652:952): item=4 name="/etc/passwd" inode=33690855 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.652:952): item=3 name="/etc/passwd" inode=33690843 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.652:952): item=2 name="/etc/passwd+" inode=33690855 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.652:952): item=1 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.652:952): item=0 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139624.652:952): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139624.652:952): arch=c000003e syscall=82 success=yes exit=0 a0=7ffe5c976e00 a1=5581835c3fc0 a2=7ffe5c976d70 a3=100 items=5 ppid=3698 pid=3699 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:04 2026
+type=PROCTITLE msg=audit(1797139624.659:953): proctitle=757365726164640074656D7075736572
+type=PATH msg=audit(1797139624.659:953): item=4 name="/etc/shadow" inode=33690843 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.659:953): item=3 name="/etc/shadow" inode=33690829 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.659:953): item=2 name="/etc/shadow+" inode=33690843 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.659:953): item=1 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139624.659:953): item=0 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139624.659:953): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139624.659:953): arch=c000003e syscall=82 success=yes exit=0 a0=7ffe5c976e00 a1=5581835c3b60 a2=7ffe5c976d70 a3=100 items=5 ppid=3698 pid=3699 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="useradd" exe="/usr/sbin/useradd" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:15 2026
+type=PROCTITLE msg=audit(1797139635.590:961): proctitle=7573657264656C002D720074656D7075736572
+type=PATH msg=audit(1797139635.590:961): item=0 name="/etc/passwd" inode=33690855 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139635.590:961): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139635.590:961): arch=c000003e syscall=257 success=yes exit=5 a0=ffffff9c a1=563fb090c8a0 a2=20902 a3=0 items=1 ppid=3708 pid=3709 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="userdel" exe="/usr/sbin/userdel" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:15 2026
+type=PROCTITLE msg=audit(1797139635.596:962): proctitle=7573657264656C002D720074656D7075736572
+type=PATH msg=audit(1797139635.596:962): item=0 name="/etc/shadow" inode=33690843 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=NORMAL cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139635.596:962): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139635.596:962): arch=c000003e syscall=257 success=yes exit=6 a0=ffffff9c a1=563fb090d160 a2=20902 a3=0 items=1 ppid=3708 pid=3709 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="userdel" exe="/usr/sbin/userdel" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:15 2026
+type=PROCTITLE msg=audit(1797139635.624:968): proctitle=7573657264656C002D720074656D7075736572
+type=PATH msg=audit(1797139635.624:968): item=4 name="/etc/passwd" inode=33690851 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.624:968): item=3 name="/etc/passwd" inode=33690855 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.624:968): item=2 name="/etc/passwd+" inode=33690851 dev=fd:00 mode=0100644 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:passwd_file_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.624:968): item=1 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.624:968): item=0 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139635.624:968): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139635.624:968): arch=c000003e syscall=82 success=yes exit=0 a0=7ffd26cb3fa0 a1=563fb090c8a0 a2=7ffd26cb3f10 a3=100 items=5 ppid=3708 pid=3709 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="userdel" exe="/usr/sbin/userdel" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"
+----
+time->Sun Dec 13 10:57:15 2026
+type=PROCTITLE msg=audit(1797139635.632:969): proctitle=7573657264656C002D720074656D7075736572
+type=PATH msg=audit(1797139635.632:969): item=4 name="/etc/shadow" inode=33690824 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=CREATE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.632:969): item=3 name="/etc/shadow" inode=33690843 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.632:969): item=2 name="/etc/shadow+" inode=33690824 dev=fd:00 mode=0100000 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:shadow_t:s0 nametype=DELETE cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.632:969): item=1 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=PATH msg=audit(1797139635.632:969): item=0 name="/etc/" inode=33685633 dev=fd:00 mode=040755 ouid=0 ogid=0 rdev=00:00 obj=system_u:object_r:etc_t:s0 nametype=PARENT cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0
+type=CWD msg=audit(1797139635.632:969): cwd="/home/nithiyanantham/rhel9-secure-company-server/docs"
+type=SYSCALL msg=audit(1797139635.632:969): arch=c000003e syscall=82 success=yes exit=0 a0=7ffd26cb3fa0 a1=563fb090d160 a2=7ffd26cb3f10 a3=100 items=5 ppid=3708 pid=3709 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=pts0 ses=1 comm="userdel" exe="/usr/sbin/userdel" subj=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 key="identity"

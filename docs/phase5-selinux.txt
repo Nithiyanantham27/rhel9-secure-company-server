@@ -1,0 +1,16 @@
+unconfined_u:object_r:httpd_sys_content_t:s0 /webdata
+SELinux fcontext                                   type               Context
+
+/webdata(/.*)?                                     all files          system_u:object_r:httpd_sys_content_t:s0 
+<h1>Company Server -Project</h1>
+----
+time->Sun Dec 13 09:56:15 2026
+type=PROCTITLE msg=audit(1797135975.732:523): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1797135975.732:523): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7fe3b4043a00 a2=7fe3bc0147c0 a3=0 items=0 ppid=2704 pid=2707 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1797135975.732:523): avc:  denied  { getattr } for  pid=2707 comm="httpd" path="/webdata/index.html" dev="dm-0" ino=51152346 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:default_t:s0 tclass=file permissive=0
+----
+time->Sun Dec 13 09:56:15 2026
+type=PROCTITLE msg=audit(1797135975.732:524): proctitle=2F7573722F7362696E2F6874747064002D44464F524547524F554E44
+type=SYSCALL msg=audit(1797135975.732:524): arch=c000003e syscall=262 success=no exit=-13 a0=ffffff9c a1=7fe3b4043ad0 a2=7fe3bc0147c0 a3=100 items=0 ppid=2704 pid=2707 auid=4294967295 uid=48 gid=48 euid=48 suid=48 fsuid=48 egid=48 sgid=48 fsgid=48 tty=(none) ses=4294967295 comm="httpd" exe="/usr/sbin/httpd" subj=system_u:system_r:httpd_t:s0 key=(null)
+type=AVC msg=audit(1797135975.732:524): avc:  denied  { getattr } for  pid=2707 comm="httpd" path="/webdata/index.html" dev="dm-0" ino=51152346 scontext=system_u:system_r:httpd_t:s0 tcontext=unconfined_u:object_r:default_t:s0 tclass=file permissive=0
+Enforcing

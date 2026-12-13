@@ -1,0 +1,11 @@
+Filesystem                   Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_data-lv_share xfs   4.0G   61M  3.9G   2% /share
+  VG      #PV #LV #SN Attr   VSize   VFree  
+  rl        1   2   0 wz--n- <19.00g      0 
+  vg_data   1   1   0 wz--n- <20.00g <16.00g
+  LV       VG      Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  root     rl      -wi-ao---- <17.00g                                                    
+  swap     rl      -wi-ao----   2.00g                                                    
+  lv_share vg_data -wi-ao----   4.00g                                                    
+/dev/mapper/rl-swap     none                    swap    defaults        0 0
+/dev/mapper/vg_data-lv_share /share xfs defaults 0 0

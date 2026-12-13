@@ -1,0 +1,9 @@
+SELinux : Enforcing
+Firewall :active
+Apache :active
+Auditd :active
+Web :200
+Filesystem                   Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_data-lv_share xfs   4.0G   61M  3.9G   2% /share
+staff:x:1001:alice,bob
+managers:x:1002:carol

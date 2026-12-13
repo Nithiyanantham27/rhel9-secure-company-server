@@ -1,0 +1,11 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        4323  1.5  0.0      0     0 ?        I    11:37   0:03 [kworker/0:0-events_freezable_pwr_efficient]
+root        4043  0.5  0.0      0     0 ?        I    11:20   0:07 [kworker/0:2-ata_sff]
+root           1  0.0  1.1 111300 19412 ?        Ss   08:52   0:01 /usr/lib/systemd/systemd --switched-root --system --deserialize 31 rhgb
+root           2  0.0  0.0      0     0 ?        S    08:52   0:00 [kthreadd]
+#!/bin/bash
+tar --acls --selinux -czf /backup/data-$(date +%F).tar.gz /share /webdata /etc/httpd/conf.d
+find /backup -name "data-*.tar.gz" -mtime +7 -delete
+0 2 * * * root/usr/local/bin/backup.sh
+total 4.0K
+-rw-r--r--. 1 root root 3.4K Dec 13 11:38 data-2026-12-13.tar.gz

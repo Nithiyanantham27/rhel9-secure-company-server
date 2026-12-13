@@ -1,0 +1,23 @@
+ Static hostname: rehel-company-srv
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: 7980a6fe70c14ac5af1849d8ef7c0af9
+         Boot ID: dfd43d1d00c9456495c8b834c8f464a3
+  Virtualization: oracle
+Operating System: Rocky Linux 9.9 (Blue Onyx)
+     CPE OS Name: cpe:/o:rocky:rocky:9::baseos
+          Kernel: Linux 5.14.0-741.22.1.el9_9.x86_64
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+Firmware Version: VirtualBox
+Enforcing
+NAME               MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sda                  8:0    0   20G  0 disk 
+├─sda1               8:1    0    1G  0 part /boot
+└─sda2               8:2    0   19G  0 part 
+  ├─rl-root        253:0    0   17G  0 lvm  /
+  └─rl-swap        253:1    0    2G  0 lvm  [SWAP]
+sdb                  8:16   0   20G  0 disk 
+└─vg_data-lv_share 253:2    0    4G  0 lvm  /share
+sr0                 11:0    1 1024M  0 rom  

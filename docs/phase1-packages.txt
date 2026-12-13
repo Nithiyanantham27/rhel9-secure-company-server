@@ -1,0 +1,7 @@
+httpd-2.4.62-13.el9_9.10.x86_64
+acl-2.4.0-2.el9.x86_64
+policycoreutils-python-utils-3.6-9.el9.noarch
+setroubleshoot-server-3.3.35-2.el9.x86_64
+audit-3.1.5-9.el9.x86_64
+tree-1.8.0-10.el9.x86_64
+package vim is not installed

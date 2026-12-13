@@ -1,0 +1,18 @@
+# file: share/staff
+# owner: root
+# group: staff
+# flags: -s-
+user::rwx
+group::rwx
+group:managers:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:managers:r-x
+default:mask::rwx
+default:other::---
+
+drwxrws---+ 2 root staff 24 Dec 13 09:26 /share/staff
+total 0
+-rw-rw----+ 1 alice staff 0 Dec 13 09:26 report.txt
