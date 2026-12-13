@@ -1,0 +1,2 @@
+-W /etc/passwd -p wa -k identity
+-W /etc/shadow -p wa -k identity
