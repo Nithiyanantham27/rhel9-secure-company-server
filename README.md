@@ -26,6 +26,6 @@ Nithiyanantham
 ![System](screenshots/01-system.png)
 ![Users](screenshots/02-users-groups.png)
 ![Storage](screenshots/03-storage.png)
-![Permission](screenshots/04-permissions.png)
+![Permission](screenshots/04-permission.png)
 ![SELinux](screenshots/05-selinux.png)
 ![Security](screenshots/06-security-health.png)
